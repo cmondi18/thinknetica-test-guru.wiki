@@ -1,1 +1,1 @@
-![ER Diagram](https://ibb.co/QjHcrn2)
+ER Diagram here - https://ibb.co/QjHcrn2
